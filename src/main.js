@@ -1,6 +1,5 @@
-import FilterView from './view/filter-view.js';
-import { render } from './render.js';
+import FiltersView from './view/filters-view.js';
+import { render, RenderPosition} from './render.js';
 
-const siteListFilterElement = document.querySelector('.trip-controls__filters');
-
-render(new FilterView(), siteListFilterElement);
+const filtersContainer = document.querySelector('.trip-controls__filters');
+render(new FiltersView(), filtersContainer, RenderPosition.BEFOREEND);
