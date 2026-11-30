@@ -1,5 +1,3 @@
-import FiltersView from './view/filters-view.js';
-import { render, RenderPosition} from './render.js';
+import renderBoard from './presenter.js';
 
-const filtersContainer = document.querySelector('.trip-controls__filters');
-render(new FiltersView(), filtersContainer, RenderPosition.BEFOREEND);
+renderBoard();
